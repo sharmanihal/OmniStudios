@@ -1,0 +1,9 @@
+{
+  "name": "OmniStudios",
+  "description": "Zero-server, zero-API, privacy-first Image & PDF processing tool. Works entirely in your browser.",
+  "requestFramePermissions": [],
+  "deployment": {
+    "provider": "github-pages",
+    "plan": "free"
+  }
+}
